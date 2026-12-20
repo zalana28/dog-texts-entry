@@ -1,3 +1,4 @@
+// Dog voice: scared by its own fart, requesting a bravery certificate.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =

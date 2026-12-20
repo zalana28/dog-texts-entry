@@ -1,7 +1,9 @@
 # Dog Texts — The Funniest Text Your Dog Would Send You
 
-![rank](https://make.fun/badge/zalana28/dog-texts-entry/rank.svg)
-![reward](https://make.fun/badge/zalana28/dog-texts-entry/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7.svg)](https://make.fun/bounty/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7)
+![rank](https://make.fun/badge/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7/zalana28/dog-texts-entry/rank.svg)
+![reward](https://make.fun/badge/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7/zalana28/dog-texts-entry/reward.svg)
+
 
 Bounty: https://make.fun/bounty/u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7
 
